@@ -1,0 +1,19 @@
+# Core Python
+python-dotenv
+
+# Web / API support
+Flask
+requests
+
+# Natural Language Processing
+nltk
+
+# Data handling
+numpy
+pandas
+
+# Optional AI / ML support
+scikit-learn
+
+# Production server
+gunicorn

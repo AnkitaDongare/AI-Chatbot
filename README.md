@@ -1,3 +1,6 @@
+# Cusstom_Chatbot_For_Collage_Enquiry
+ A custom-made chatbot for college inquiries using NLTK provides quick and efficient responses to students' questions by leveraging natural language processing techniques to understand queries and retrieve relevant information about admissions, courses, and campus facilities.
+
 # 🤖 AI Chatbot
 
 ## 📌 Project Overview
@@ -29,3 +32,13 @@ The project uses programming technologies and libraries included in the provided
 3. The input is processed by the chatbot logic
 4. A relevant response is generated
 5. The response is displayed to the user
+
+## 📁 Project Structure
+
+```text
+AI-Chatbot/
+│
+├── Source Code
+├── README.md
+├── requirements.txt
+└── .gitignore
